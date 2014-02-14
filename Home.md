@@ -1,1 +1,1 @@
-* [Release History]
+* [[Release History]]
