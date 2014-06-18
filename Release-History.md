@@ -1,5 +1,5 @@
 ### v16.0
-* Fixed pagination issues. (#7558)
+* Fixed pagination issues. ([#7558](https://issues.dp.la/issues/7558))
 * Added note to README.md about log file.
 * Fixed config file and log file that were committed to the repo.
 * Added .gitignore in `application/config`.
