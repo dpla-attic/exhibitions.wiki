@@ -1,4 +1,4 @@
-### 16.0
+### v16.0
 * Fixed pagination issues. (#7558)
 * Added note to README.md about log file.
 * Fixed config file and log file that were committed to the repo.
