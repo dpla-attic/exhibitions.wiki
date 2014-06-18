@@ -1,3 +1,18 @@
+### 16.0
+* Fixed pagination issues. (#7558)
+* Added note to README.md about log file.
+* Fixed config file and log file that were committed to the repo.
+* Added .gitignore in `application/config`.
+
+**Upgrading to 16.0:**
+* Back up `application/config/config.ini`!  If you do a `git checkout` or `git pull` to this release, it will remove this file.
+* Optionally, back up `application/logs/errors.log`.
+* After you have upgraded the code, copy the backed-up `config.ini` back into place.
+* Create a new empty file `application/logs/errors.log`.
+ 
+### v15.0
+* Attempted pagination fix
+
 ### v14.0
 * Add new navigation for DPLA WordPress information architecture changes
 
