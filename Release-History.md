@@ -1,3 +1,6 @@
+### v17.0 
+* Added Tutorials to Help menu ([#7566](https://issues.dp.la/issues/7566))
+
 ### v16.0
 * Fixed pagination issues. ([#7558](https://issues.dp.la/issues/7558))
 * Added note to README.md about log file.
