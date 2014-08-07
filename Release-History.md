@@ -1,5 +1,5 @@
 ### [v17.0](https://github.com/dpla/exhibitions/releases/tag/v17.0)
-* Privileged manually entered metadata for items with hasVersion ([#7561](https://issues.dp.la/issues/7561#change-27689))
+* Privileged manually entered metadata for items with hasVersion ([#7561](https://issues.dp.la/issues/7561))
 
 ### v16.1 
 * Added Tutorials to Help menu ([#7566](https://issues.dp.la/issues/7566))
