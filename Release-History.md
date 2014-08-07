@@ -1,4 +1,7 @@
-### v17.0 
+### v17.0
+* Privileged manually entered metadata for items with hasVersion ([#7561](https://issues.dp.la/issues/7561#change-27689))
+
+### v16.1 
 * Added Tutorials to Help menu ([#7566](https://issues.dp.la/issues/7566))
 
 ### v16.0
