@@ -1,3 +1,13 @@
+### [v18.0.0](https://github.com/dpla/exhibitions/releases/tag/v18.0.0)
+* Update and improve metadata overlay on DPLA story and theme pages
+  * Add link to view item in portal [(#7661)](https://issues.dp.la/issues/7661)
+  * Add Standardized Rights field (MAPV3.1 compatible) [(#7662)](https://issues.dp.la/issues/7662)
+  * Replace Data Provider field with Contributing Institution field (MAPV3.1 compatible) [(#7628)](https://issues.dp.la/issues/7628)
+  * Parse api return values that are in Array format [(#7659)](https://issues.dp.la/issues/7659)
+  * Move logic from story and theme views to DPLA helper [(#7652)](https://issues.dp.la/issues/7652)
+
+Starting with Release v18.0.0, release names will follow the [Semantic Versioning](http://semver.org/) standard.
+
 ### [v17.0](https://github.com/dpla/exhibitions/releases/tag/v17.0)
 * Privileged manually entered metadata for items with hasVersion ([#7561](https://issues.dp.la/issues/7561))
 
