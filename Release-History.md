@@ -1,3 +1,10 @@
+### [v18.0.2](https://github.com/dpla/exhibitions/releases/tag/v18.0.2)
+* Increase max upload size to 25M (task [#7703](https://issues.dp.la/issues/7703), pull request [#23](https://github.com/dpla/exhibitions/pull/23))
+
+### [v18.0.1](https://github.com/dpla/exhibitions/releases/tag/v18.0.1)
+* Add "GIF IT UP" link to "Get Involved" menu (task [#7721](https://issues.dp.la/issues/7721), pull request [#25](https://github.com/dpla/exhibitions/pull/25))
+* Add "Bookshelf" link to footer (task [#7601](https://issues.dp.la/issues/7601), pull request [#24](https://github.com/dpla/exhibitions/pull/24))
+
 ### [v18.0.0](https://github.com/dpla/exhibitions/releases/tag/v18.0.0)
 * Update and improve metadata overlay on DPLA story and theme pages
   * Add link to view item in portal [(#7661)](https://issues.dp.la/issues/7661)
