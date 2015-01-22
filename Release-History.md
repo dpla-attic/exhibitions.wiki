@@ -1,3 +1,7 @@
+### [v18.0.3](https://github.com/dpla/exhibitions/releases/tag/v18.0.3)
+* Update DPLA 'Get Involved' nav
+* Change licensing information
+
 ### [v18.0.2](https://github.com/dpla/exhibitions/releases/tag/v18.0.2)
 * Increase max upload size to 25M (task [#7703](https://issues.dp.la/issues/7703), pull request [#23](https://github.com/dpla/exhibitions/pull/23))
 
