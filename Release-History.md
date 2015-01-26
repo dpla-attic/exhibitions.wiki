@@ -1,3 +1,6 @@
+### [v18.0.4](https://github.com/dpla/exhibitions/releases/tag/v18.0.4)
+* Update DPLAfest 2015 link
+
 ### [v18.0.3](https://github.com/dpla/exhibitions/releases/tag/v18.0.3)
 * Update DPLA 'Get Involved' nav
 * Change licensing information
