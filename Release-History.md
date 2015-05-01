@@ -1,3 +1,6 @@
+### [v18.0.5](https://github.com/dpla/exhibitions/releases/tag/v18.0.5)
+* Add citation to exhibit using description field
+
 ### [v18.0.4](https://github.com/dpla/exhibitions/releases/tag/v18.0.4)
 * Update DPLAfest 2015 link
 
