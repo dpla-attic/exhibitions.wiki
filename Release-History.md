@@ -1,3 +1,6 @@
+### [v18.0.6](https://github.com/dpla/exhibitions/releases/tag/v18.0.6)
+* Revert "Modified UsersController to set cache-cancelling cookie for proxy"
+
 ### [v18.0.5](https://github.com/dpla/exhibitions/releases/tag/v18.0.5)
 * Add citation to exhibit using description field
 
