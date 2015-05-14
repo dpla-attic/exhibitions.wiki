@@ -1,4 +1,4 @@
-### [v18.0.7](https://github.com/dpla/exhibitions/releases/tag/v18.0.7)
+### [v18.0.7](https://github.com/dpla/exhibitions/releases/tag/v18.0.7) - May 14, 2015
 * Change nav link
 
 ### [v18.0.6](https://github.com/dpla/exhibitions/releases/tag/v18.0.6)
