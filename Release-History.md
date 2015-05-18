@@ -1,3 +1,6 @@
+### [v18.0.8](https://github.com/dpla/exhibitions/releases/tag/v18.0.8) - May 18, 2015
+* Remove extra paragraph tag from citation
+
 ### [v18.0.7](https://github.com/dpla/exhibitions/releases/tag/v18.0.7) - May 14, 2015
 * Change nav link
 
