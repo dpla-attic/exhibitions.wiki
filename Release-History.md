@@ -1,3 +1,6 @@
+### [v18.0.10](https://github.com/dpla/exhibitions/releases/tag/v18.0.10) - June 9, 2015
+* Fix theme menu layout (task [#7818](https://issues.dp.la/issues/7818))
+
 ### [v18.0.9](https://github.com/dpla/exhibitions/releases/tag/v18.0.9) - May 22, 2015
 * Change nav link
 
