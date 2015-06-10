@@ -1,3 +1,6 @@
+### [v18.0.11](https://github.com/dpla/exhibitions/releases/tag/v18.0.11) - June 10, 2015
+* Fix word wrap on lefthand sidebar (task [#7824](https://issues.dp.la/issues/7824))
+
 ### [v18.0.10](https://github.com/dpla/exhibitions/releases/tag/v18.0.10) - June 9, 2015
 * Fix theme menu layout (task [#7818](https://issues.dp.la/issues/7818))
 
