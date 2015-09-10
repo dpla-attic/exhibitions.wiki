@@ -1,7 +1,7 @@
-### [v18.0.13](https://github.com/dpla/exhibitions/releases/tag/v18.0.13) - 
+### [v18.0.13](https://github.com/dpla/exhibitions/releases/tag/v18.0.13) - Sep 10, 2015
 * Edit nav menu (fixes [#7988](https://issues.dp.la/issues/7988))
 
-### [v18.0.12](https://github.com/dpla/exhibitions/releases/tag/v18.0.12) - 
+### [v18.0.12](https://github.com/dpla/exhibitions/releases/tag/v18.0.12) - Aug 28, 2015
 * Edit nav menu (fixes [#7895](https://issues.dp.la/issues/7895))
 
 ### [v18.0.11](https://github.com/dpla/exhibitions/releases/tag/v18.0.11) - June 10, 2015
