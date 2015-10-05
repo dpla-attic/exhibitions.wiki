@@ -1,3 +1,7 @@
+### [v18.0.14](https://github.com/dpla/exhibitions/releases/tag/v18.0.14) - Oct 5, 2015
+
+* Changes to top-level menu items (fixes [#8054](https://issues.dp.la/issues/8054))
+
 ### [v18.0.13](https://github.com/dpla/exhibitions/releases/tag/v18.0.13) - Sep 10, 2015
 * Edit nav menu (fixes [#7988](https://issues.dp.la/issues/7988))
 
