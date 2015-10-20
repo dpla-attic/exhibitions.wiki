@@ -1,3 +1,7 @@
+### [v18.1.0](https://github.com/dpla/exhibitions/releases/tag/v18.1.0) - Oct 20, 2015
+
+* Add Education menu
+
 ### [v18.0.14](https://github.com/dpla/exhibitions/releases/tag/v18.0.14) - Oct 5, 2015
 
 * Changes to top-level menu items (fixes [#8054](https://issues.dp.la/issues/8054))
