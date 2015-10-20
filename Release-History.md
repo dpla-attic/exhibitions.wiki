@@ -1,3 +1,7 @@
+### [v18.1.1](https://github.com/dpla/exhibitions/releases/tag/v18.1.1) - Oct 20, 2015
+
+* Fix education outreach link
+
 ### [v18.1.0](https://github.com/dpla/exhibitions/releases/tag/v18.1.0) - Oct 20, 2015
 
 * Add Education menu
