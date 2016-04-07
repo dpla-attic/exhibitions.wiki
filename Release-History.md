@@ -1,3 +1,7 @@
+### [v18.1.3](https://github.com/dpla/exhibitions/releases/tag/v18.1.3) - Apr 2, 2016
+
+* Update menu
+
 ### [v18.1.2](https://github.com/dpla/exhibitions/releases/tag/v18.1.2) - Dec 7, 2015
 
 * Update menu
