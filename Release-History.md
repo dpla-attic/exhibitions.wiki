@@ -1,3 +1,5 @@
+### As of Jul 6, 2016, release notes can be found in the [Changelog](https://github.com/dpla/exhibitions/blob/develop/Changelog.md).
+
 ### [v18.1.3](https://github.com/dpla/exhibitions/releases/tag/v18.1.3) - Apr 2, 2016
 
 * Update menu
